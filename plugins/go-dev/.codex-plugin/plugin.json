@@ -1,0 +1,29 @@
+{
+  "author": {
+    "email": "cenaviat@gmail.com",
+    "name": "Carlos Navia"
+  },
+  "description": "Go engineering toolkit: scaffolding, REST/gRPC APIs, architecture, security, testing, observability, and quality gates.",
+  "interface": {
+    "capabilities": [],
+    "category": "Productivity",
+    "defaultPrompt": "Diseña e implementa una API REST Go con pruebas y quality gates.",
+    "developerName": "Carlos Navia",
+    "displayName": "go-dev",
+    "longDescription": "Skills, agents y commands de ingeniería Go con starters Gin/net/http y quality gates. No afiliado a los fabricantes citados.",
+    "shortDescription": "Go engineering toolkit"
+  },
+  "keywords": [
+    "go",
+    "golang",
+    "rest",
+    "grpc",
+    "testing",
+    "security"
+  ],
+  "name": "go-dev",
+  "skills": "./skills",
+  "agents": "./agents",
+  "commands": "./commands",
+  "version": "1.0.0"
+}

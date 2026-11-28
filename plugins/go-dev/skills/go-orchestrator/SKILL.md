@@ -1,0 +1,6 @@
+---
+name: go-orchestrator
+description: Coordinar cualquier tarea de ingeniería Go desde especificación hasta QA y entrega, incluyendo APIs REST.
+---
+# Orquestador
+Inspecciona versión, arquitectura, dependencias, permisos y cambios existentes. Define criterios verificables. Lee el catálogo `../../CATALOG.md` y carga solo los skills pertinentes. Para trabajo largo, deriva al agent de dominio del plugin (`go-pro`, `go-api-engineer`, `go-architect`, `go-security-reviewer`, `go-test-engineer`, `go-platform-engineer`) o al command slash adecuado (`go-scaffold`, `go-add-feature`, `go-quality-gates`, etc.). Para REST activa go-rest-api, go-api-design, go-openapi, go-api-security, go-testing, go-http-client, go-health-shutdown y go-quality-gates; agrega persistencia y observabilidad si aplican. Usa Gin para proyectos nuevos si no existe preferencia; respeta net/http u otro router existente. No cambies stack sin justificar. Lee `../../framework/README.md` para iniciar un proyecto. Mantén planes e informes fuera del repositorio salvo autorización; no copies código o secretos a ubicaciones externas sin permiso. No instales herramientas ni hagas commits, push, despliegues o migraciones destructivas sin autorización. Revisa diff, ejecuta gates aplicables y reporta resultados reales, no ejecutados y riesgos residuales.

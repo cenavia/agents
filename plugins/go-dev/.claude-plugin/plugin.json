@@ -1,0 +1,25 @@
+{
+  "name": "go-dev",
+  "version": "1.0.0",
+  "description": "Go engineering toolkit: scaffolding, REST/gRPC APIs, architecture, security, testing, observability, and quality gates derived from authoritative Go documentation.",
+  "author": {
+    "name": "Carlos Navia",
+    "email": "cenaviat@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "go",
+    "golang",
+    "rest",
+    "grpc",
+    "gin",
+    "testing",
+    "security",
+    "docker",
+    "ci-cd",
+    "observability"
+  ],
+  "commands": "./commands/",
+  "skills": "./skills/",
+  "agents": "./agents/"
+}

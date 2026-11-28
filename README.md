@@ -12,6 +12,7 @@ Repositorio personal de plugins y agentes para Claude Code.
 - **ai-dev**: Toolkit de IA — LangGraph, RAG, prompts, búsqueda vectorial y evaluación de LLMs
 - **ui-design**: Diseño UI/UX — móvil (iOS, Android, React Native), web, sistemas de diseño y accesibilidad
 - **python-dev**: Toolkit Python — scaffolding, features, auth, observabilidad, tests y CI/CD (FastAPI, Django, GraphQL)
+- **go-dev**: Toolkit Go — scaffolding Gin/net/http, APIs, arquitectura, seguridad, tests, observabilidad, CI/CD y quality gates
 - **ds-angular-storybook**: Design system Angular desde PRD — tokens, componentes (átomos → organismos), layout, catálogo Storybook y tests Jest
 - **code-documentation**: Documentación técnica — generación de docs, explicación de código, redacción técnica y creación de tutoriales
 - **agent-config**: Configuración de agentes/subagentes (agentskills.io) — scaffold de AGENTS.md, skills, setup, sync y soporte multi-asistente (Claude Code, Codex, Gemini, Copilot)
